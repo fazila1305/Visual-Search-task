@@ -1,0 +1,20 @@
+23.8519 	INFO 	Loaded monitor calibration from ['2025_08_06 22:11']
+23.9664 	WARNING 	User requested fullscreen with size [1024  768], but screen is actually [1366, 768]. Using actual size
+24.9247 	INFO 	Using renderer 'Intel(R) UHD Graphics' for graphics
+24.9247 	INFO 	OpenGL version supported by driver is 4..
+24.9681 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000018A2CD49060>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000018A2CD49000>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000018A2CE0A8F0>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([1366,  768]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+24.9682 	EXP 	window1: backgroundImage = ''
+24.9682 	EXP 	window1: backgroundFit = 'none'
+25.2907 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+25.2908 	EXP 	window1: recordFrameIntervals = False
+25.4389 	EXP 	window1: recordFrameIntervals = True
+25.6237 	EXP 	Screen (0) actual frame rate measured at 59.76Hz
+25.6238 	EXP 	window1: recordFrameIntervals = False
+25.7762 	INFO 	keyboard.Keyboard is using ptb backend.
+25.7762 	EXP 	Visual Search: status = STARTED
+25.7886 	EXP 	Created fixation = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.1, 0.1]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+25.9656 	EXP 	Created target = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05000000000000001), italic=False, languageStyle='LTR', name='target', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='T', units='height', win=Window(...), wrapWidth=1)
+0.0019 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+0.1199 	INFO 	saved data to C:\Users\fazil\data\455503_Visual Search_2025-09-13_23h38.09.708.psydat
+0.1207 	INFO 	saved data to 'C:\\Users\\fazil\\data\\455503_Visual Search_2025-09-13_23h38.09.708.csv'
+0.1470 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
